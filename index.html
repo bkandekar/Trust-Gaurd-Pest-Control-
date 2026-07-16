@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC Pest Control | Premium Eco-Friendly Pest Protection</title>
+    <meta name="description" content="Professional, eco-friendly pest control services for residential and commercial spaces. Expert technicians, 24/7 emergency response, and 100% satisfaction guaranteed.">
+    
+    <!-- Google Fonts: Sora (headings), Roboto (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        slateBlue: '#3A5A78',
+                        aquaAccent: '#4CC9F0',
+                        lightGrey: '#F4F6F8',
+                    },
+                    fontFamily: {
+                        sora: ['Sora', 'sans-serif'],
+                        roboto: ['Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Utility Styles -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Roboto:wght@300;400;500;700&display=swap');
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #F4F6F8;
+            color: #3A5A78;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Sora', sans-serif;
+            font-weight: 800;
+        }
+        
+        /* Modern Masonry Grid & Magazine Grid Adjustments */
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(1, 1fr);
+            gap: 28px;
+        }
+        @media (min-width: 768px) {
+            .masonry-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .card-tall {
+                grid-row: span 2;
+            }
+            .card-wide {
+                grid-column: span 2;
+            }
+        }
+        @media (min-width: 1024px) {
+            .masonry-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-auto-rows: 240px;
+            }
+        }
+
+        /* Bold Typography Design Theme Classes */
+        .font-sora { font-family: 'Sora', sans-serif; }
+        .hero-mask { clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%); }
+        .glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .active-tab { border-bottom: 3px solid #4CC9F0; }
+
+        /* Interactive Underlines */
+        .nav-link {
+            position: relative;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.15em;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: -4px;
+            left: 0;
+            background-color: #4CC9F0;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Scroll-triggered Fade Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Pulse Animation for Floating WhatsApp Button */
+        @keyframes custom-pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(76, 201, 240, 0.7);
+            }
+            50% {
+                transform: scale(1.08);
+                box-shadow: 0 0 0 12px rgba(76, 201, 240, 0);
+            }
+        }
+        .animate-whatsapp-pulse {
+            animation: custom-pulse 2s infinite;
+        }
+
+        /* Sleek custom scrollbars */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F4F6F8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3A5A78;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #4CC9F0;
+        }
+    </style>
+
+    <!-- START ANALYTICS & TRACKING SNIPPET -->
+    <!-- Google Analytics 4 (GA4) Tracking Snippet -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <!-- END ANALYTICS & TRACKING SNIPPET -->
+
+    <!-- LocalBusiness Schema Markup (SEO) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PestControlService",
+      "name": "ABC Pest Control",
+      "image": "https://placehold.co/800x600/3A5A78/FFFFFF?text=ABC+Pest+Control+Logo",
+      "@id": "https://abcpestcontrol.example.com",
+      "url": "https://abcpestcontrol.example.com",
+      "telephone": "+18005550199",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100 Safe Haven Boulevard, Suite 500",
+        "addressLocality": "Metro City",
+        "addressRegion": "NY",
+        "postalCode": "10001",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7128,
+        "longitude": -74.0060
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "sameAs": [
+        "https://www.facebook.com/abcpestcontrol",
+        "https://www.instagram.com/abcpestcontrol",
+        "https://www.twitter.com/abcpestcontrol"
+      ]
+    }
+    </script>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 1. HEADER SECTION -->
+    <header id="sticky-header" class="fixed top-0 left-0 w-full z-40 bg-white transition-all duration-300 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex flex-col group justify-center">
+                    <span class="font-sora font-extrabold text-3xl tracking-tighter leading-none uppercase text-slateBlue transition-colors duration-300 group-hover:text-aquaAccent">
+                        ABC<span class="text-aquaAccent">.</span>
+                    </span>
+                    <span class="text-[9px] uppercase tracking-widest font-extrabold opacity-60 text-slateBlue mt-0.5 transition-colors duration-300 group-hover:text-aquaAccent">Pest Control</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-slateBlue hover:text-aquaAccent transition-colors py-2">Home</a>
+                    <a href="#services" class="nav-link text-slateBlue hover:text-aquaAccent transition-colors py-2">Services</a>
+                    <a href="#about" class="nav-link text-slateBlue hover:text-aquaAccent transition-colors py-2">About</a>
+                    <a href="#gallery" class="nav-link text-slateBlue hover:text-aquaAccent transition-colors py-2">Gallery</a>
+                    <a href="#contact" class="nav-link text-slateBlue hover:text-aquaAccent transition-colors py-2">Contact</a>
+                </nav>
+
+                <!-- Phone + CTA -->
+                <div class="hidden lg:flex items-center space-x-6">
+                    <a href="tel:+18005550199" class="flex items-center space-x-2 text-slateBlue hover:text-aquaAccent font-extrabold uppercase tracking-wider text-xs transition-colors">
+                        <i class="fa-solid fa-phone text-aquaAccent"></i>
+                        <span>+1 (800) 555-0199</span>
+                    </a>
+                    <a href="#contact" class="bg-slateBlue hover:bg-slate-700 text-white font-sora font-extrabold uppercase tracking-wider text-xs px-6 py-3.5 rounded-xl shadow-md transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-lg">
+                        Get Free Inspection
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-slateBlue p-2 focus:outline-none" aria-label="Toggle Navigation Menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-6 space-y-4 shadow-lg transition-all duration-300">
+            <a href="#home" class="mobile-nav-link block font-extrabold uppercase tracking-wider text-sm text-slateBlue hover:text-aquaAccent transition-colors">Home</a>
+            <a href="#services" class="mobile-nav-link block font-extrabold uppercase tracking-wider text-sm text-slateBlue hover:text-aquaAccent transition-colors">Services</a>
+            <a href="#about" class="mobile-nav-link block font-extrabold uppercase tracking-wider text-sm text-slateBlue hover:text-aquaAccent transition-colors">About</a>
+            <a href="#gallery" class="mobile-nav-link block font-extrabold uppercase tracking-wider text-sm text-slateBlue hover:text-aquaAccent transition-colors">Gallery</a>
+            <a href="#contact" class="mobile-nav-link block font-extrabold uppercase tracking-wider text-sm text-slateBlue hover:text-aquaAccent transition-colors">Contact</a>
+            <div class="pt-4 border-t border-gray-100 flex flex-col space-y-4">
+                <a href="tel:+18005550199" class="flex items-center space-x-3 text-slateBlue font-extrabold uppercase tracking-wider text-sm">
+                    <i class="fa-solid fa-phone text-aquaAccent"></i>
+                    <span>+1 (800) 555-0199</span>
+                </a>
+                <a href="#contact" class="mobile-nav-link bg-slateBlue text-center text-white font-sora font-extrabold uppercase tracking-wider text-xs py-3.5 rounded-xl shadow-md hover:bg-slate-700 transition-colors">
+                    Get Free Inspection
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (Magazine Grid) -->
+    <section id="home" class="relative min-h-screen pt-20 flex items-center bg-lightGrey overflow-hidden">
+        <!-- Main Background Visual (Editorial, modern framing) -->
+        <div class="absolute inset-0 z-0 hero-mask">
+            <img src="https://placehold.co/1920x1080/3A5A78/FFFFFF?text=Modern+Pest+Free+Sanctuary" alt="Modern clean interior showcasing a pest free clean safe home" class="w-full h-full object-cover object-center filter brightness-95">
+            <!-- Smooth Editorial Overlay Mask -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-slateBlue/95 via-slateBlue/75 to-transparent"></div>
+        </div>
+
+        <!-- Headline Overlay (Editorial layout positioned strategically) -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-16 lg:py-24 flex flex-col justify-end min-h-[calc(100vh-80px)]">
+            <div class="reveal max-w-2xl bg-white/95 backdrop-blur-md p-8 md:p-12 rounded-2xl shadow-2xl border-l-8 border-aquaAccent self-start lg:mt-auto mb-10 transition-transform duration-500 hover:scale-[1.01]">
+                <span class="inline-block bg-slateBlue/10 text-slateBlue font-sora font-extrabold text-xs uppercase tracking-widest px-3.5 py-1.5 rounded-md mb-4">
+                    The Modern Standard
+                </span>
+                <h1 class="font-sora font-light italic text-3xl md:text-5xl leading-tight text-slateBlue mb-6">
+                    Surgical precision, <br><span class="font-extrabold not-italic text-slateBlue">uncompromised.</span>
+                </h1>
+                <p class="text-gray-600 text-base md:text-lg leading-relaxed mb-8">
+                    We don't just spray and pray. We deploy advanced biosecurity barriers and targeted insect/rodent management methodologies, ensuring your sanctuary remains secure and toxicity-free.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-[#4CC9F0] hover:bg-sky-400 text-slateBlue text-center font-sora font-extrabold uppercase tracking-wider text-xs px-8 py-4 rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+                        Get Free Inspection Today
+                    </a>
+                    <a href="#services" class="border-2 border-slateBlue/20 hover:border-slateBlue text-slateBlue text-center font-sora font-extrabold uppercase tracking-wider text-xs px-8 py-4 rounded-xl transition-all duration-300">
+                        Explore Our Systems
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. TRUST & STATS BAR -->
+    <section class="bg-slateBlue py-12 relative z-20 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-4 divide-y md:divide-y-0 md:divide-x divide-white/15">
+                <!-- Badge 1 -->
+                <div class="text-center md:px-4 flex flex-col items-center justify-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-3">
+                        <i class="fa-solid fa-award text-aquaAccent text-xl"></i>
+                    </div>
+                    <span class="font-sora font-extrabold text-3xl text-white block mb-1">10+ Years</span>
+                    <span class="text-gray-300 text-xs uppercase tracking-wider font-semibold">Of Surgical Protection</span>
+                </div>
+                <!-- Badge 2 -->
+                <div class="text-center pt-6 md:pt-0 md:px-4 flex flex-col items-center justify-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-3">
+                        <i class="fa-solid fa-house-chimney text-aquaAccent text-xl"></i>
+                    </div>
+                    <span class="font-sora font-extrabold text-3xl text-white block mb-1">500+ Homes</span>
+                    <span class="text-gray-300 text-xs uppercase tracking-wider font-semibold">Vigilantly Cleared</span>
+                </div>
+                <!-- Badge 3 -->
+                <div class="text-center pt-6 md:pt-0 md:px-4 flex flex-col items-center justify-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-3">
+                        <i class="fa-solid fa-user-shield text-aquaAccent text-xl"></i>
+                    </div>
+                    <span class="font-sora font-extrabold text-3xl text-white block mb-1">Licensed</span>
+                    <span class="text-gray-300 text-xs uppercase tracking-wider font-semibold">& Environmentally Certified</span>
+                </div>
+                <!-- Badge 4 -->
+                <div class="text-center pt-6 md:pt-0 md:px-4 flex flex-col items-center justify-center reveal">
+                    <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mb-3">
+                        <i class="fa-solid fa-clock text-aquaAccent text-xl"></i>
+                    </div>
+                    <span class="font-sora font-extrabold text-3xl text-white block mb-1">24/7 Response</span>
+                    <span class="text-gray-300 text-xs uppercase tracking-wider font-semibold">Emergency Defenses Open</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICES SECTION (Magazine Grid / Masonry Layout) -->
+    <section id="services" class="py-24 bg-lightGrey">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header (Editorial-style, bold typography) -->
+            <div class="text-left mb-16 max-w-3xl reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Our Capabilities</span>
+                <h2 class="font-sora font-extrabold text-4xl md:text-5xl text-slateBlue mb-6 tracking-tight leading-tight uppercase">
+                    Top-Tier Bio-Defense Protocols
+                </h2>
+                <div class="h-1.5 w-20 bg-aquaAccent mb-6"></div>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    Our targeted defense modules ensure surgical eradication of unwelcome infestations. Explore our top 8 most requested systems.
+                </p>
+            </div>
+
+            <!-- Masonry Grid with varying card sizes -->
+            <div class="masonry-grid mb-16">
+                
+                <!-- Service 1: Termite Barriers (Card: Wide / Large) -->
+                <div class="card-wide bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col md:flex-row group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="md:w-1/2 relative overflow-hidden">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Termite+Barrier" alt="Eco termite barrier and wooden beam inspection" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slateBlue/40 to-transparent"></div>
+                    </div>
+                    <div class="md:w-1/2 p-8 flex flex-col justify-between">
+                        <div>
+                            <span class="text-aquaAccent text-xs uppercase font-extrabold tracking-wider">Most Requested</span>
+                            <h3 class="font-sora font-extrabold text-2xl text-slateBlue mt-1 mb-3">Termite Eradication</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                                Invisible chemical barriers and bait stations designed to protect foundation integrity and stop wood damage instantly.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Bed Bug Extermination (Card: Tall) -->
+                <div class="card-tall bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-64 md:h-80">
+                        <img src="https://placehold.co/800x1000/3A5A78/FFFFFF?text=Bed+Bug+Heat" alt="Eco heat treatment for bed bugs on modern mattress" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slateBlue/40 to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-2xl text-slateBlue mb-3">Bed Bug Extermination</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                                Thermal remediation and non-toxic targeted bio-sprays eradicating bed bugs at all life stages in a single treatment session.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3: Rodent Exclusion (Card: Regular) -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Rodent+Exclusion" alt="Secure steel mesh exclusion barrier for mouse entry point" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-xl text-slateBlue mb-2">Rodent Exclusion</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                                Strategic sealing of ingress points and deployment of eco-friendly, non-hazardous active active baiting systems.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 4: Cockroach Elimination (Card: Regular) -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Roach+Elimination" alt="Professional crack and crevice insect bait gel application" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-xl text-slateBlue mb-2">Cockroach Elimination</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                                Micro-targeted bait gel and growth regulators designed to safely collapse colonies without chemical saturation.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 5: Mosquito & Outdoor Fogging (Card: Wide) -->
+                <div class="card-wide bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col md:flex-row group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="md:w-1/2 relative overflow-hidden">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Mosquito+Fogging" alt="Outdoor eco fogging treatment on residential garden perimeter" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slateBlue/40 to-transparent"></div>
+                    </div>
+                    <div class="md:w-1/2 p-8 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-2xl text-slateBlue mb-3">Mosquito & Yard Fogging</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                                Targeted outdoor eco-friendly mist barriers and larvae controls, reclaiming your yard for premium leisure.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 6: Ant Colony Elimination (Card: Regular) -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Ant+Elimination" alt="Gel bait applied near kitchen ant path" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-xl text-slateBlue mb-2">Ant Colony Elimination</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                                Eradication of entire nests using non-repellent transfer agents that termites and ants carry back to queens.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 7: Commercial Multi-Pest Audit (Card: Tall) -->
+                <div class="card-tall bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-64 md:h-80">
+                        <img src="https://placehold.co/800x1000/3A5A78/FFFFFF?text=Commercial+Pest+Audit" alt="Pest inspector taking notes in a commercial food facility" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slateBlue/40 to-transparent"></div>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <span class="text-slateBlue text-xs uppercase font-extrabold tracking-wider bg-lightGrey px-3 py-1 rounded-full">For Enterprise</span>
+                            <h3 class="font-sora font-extrabold text-2xl text-slateBlue mt-3 mb-3">Commercial Defense</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                                Continuous sanitation audits, monitoring stations, and proactive protection systems tailored for retail, culinary, and warehousing spaces.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 8: Wildlife Relocation (Card: Regular) -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border-l-8 border-slateBlue hover:border-aquaAccent transition-all duration-300 flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl reveal">
+                    <div class="relative overflow-hidden h-48">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Wildlife+Control" alt="Humane cage trap set near raccoon trail" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-sora font-extrabold text-xl text-slateBlue mb-2">Humane Wildlife Control</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-4">
+                                Safe trapping, exclusion barriers, and ecological relocation of raccoons, squirrels, bats, and opossums.
+                            </p>
+                        </div>
+                        <a href="#contact" class="inline-flex items-center text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs hover:text-aquaAccent transition-colors">
+                            Book Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Centralized Booking Navigation Button -->
+            <div class="text-center reveal">
+                <a href="#contact" class="inline-block bg-slateBlue hover:bg-slate-700 text-white font-sora font-extrabold uppercase tracking-wider text-xs px-10 py-5 rounded-xl shadow-md transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl">
+                    View All Services & Book <i class="fa-solid fa-chevron-right ml-2 text-sm text-aquaAccent"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. WHY CHOOSE US SECTION -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-center lg:space-x-16">
+                <!-- Image Block (Editorial visual) -->
+                <div class="lg:w-1/2 mb-12 lg:mb-0 reveal">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-full h-full bg-aquaAccent/20 rounded-3xl z-0"></div>
+                        <img src="https://placehold.co/800x800/3A5A78/FFFFFF?text=Eco-Friendly+Precision" alt="Scientific precision eco safe bio sprays and equipment" class="relative z-10 w-full h-auto object-cover rounded-3xl shadow-xl">
+                    </div>
+                </div>
+
+                <!-- Text Content -->
+                <div class="lg:w-1/2 reveal">
+                    <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Why Protect with Us</span>
+                    <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 leading-tight uppercase">
+                        We Engineered A Smarter Solution
+                    </h2>
+                    <div class="h-1.5 w-20 bg-aquaAccent mb-6"></div>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        Traditional pest control utilizes generic saturated sprays. ABC Pest Control applies targeted eco-sensitive biochemical boundaries. Safe for kids, pets, and our planet—relentless on pests.
+                    </p>
+
+                    <!-- Feature Points -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Point 1 -->
+                        <div class="flex items-start space-x-4 border-l-4 border-slateBlue/10 pl-3">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-lightGrey flex items-center justify-center text-slateBlue">
+                                <i class="fa-solid fa-leaf text-aquaAccent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm mb-1">100% Eco-Safe</h4>
+                                <p class="text-gray-500 text-xs leading-relaxed">EPA-approved, biological formulations safeguarding your children and furry friends.</p>
+                            </div>
+                        </div>
+                        <!-- Point 2 -->
+                        <div class="flex items-start space-x-4 border-l-4 border-slateBlue/10 pl-3">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-lightGrey flex items-center justify-center text-slateBlue">
+                                <i class="fa-solid fa-user-doctor text-aquaAccent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm mb-1">Entomologists</h4>
+                                <p class="text-gray-500 text-xs leading-relaxed">Our strategists study pest biologies to deploy targeted elimination patterns.</p>
+                            </div>
+                        </div>
+                        <!-- Point 3 -->
+                        <div class="flex items-start space-x-4 border-l-4 border-slateBlue/10 pl-3">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-lightGrey flex items-center justify-center text-slateBlue">
+                                <i class="fa-solid fa-shield text-aquaAccent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm mb-1">Shield Protect</h4>
+                                <p class="text-gray-500 text-xs leading-relaxed">If pests break through inside 30 days, we treat again completely free.</p>
+                            </div>
+                        </div>
+                        <!-- Point 4 -->
+                        <div class="flex items-start space-x-4 border-l-4 border-slateBlue/10 pl-3">
+                            <div class="flex-shrink-0 w-10 h-10 rounded-lg bg-lightGrey flex items-center justify-center text-slateBlue">
+                                <i class="fa-solid fa-file-invoice-dollar text-aquaAccent"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm mb-1">Clear Pricing</h4>
+                                <p class="text-gray-500 text-xs leading-relaxed">Zero hidden fees, zero high-pressure lock-in contracts.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. THE PROCESS / HOW IT WORKS -->
+    <section class="py-24 bg-lightGrey">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Our Protocol</span>
+                <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 uppercase">How Your Protection Works</h2>
+                <div class="h-1.5 w-20 bg-aquaAccent mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <!-- Timeline Connecting Line (Desktop) -->
+                <div class="hidden md:block absolute top-1/4 left-0 w-full h-0.5 bg-gray-200 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative z-10 text-center reveal">
+                    <div class="w-16 h-16 rounded-full bg-white text-slateBlue shadow-md font-sora font-extrabold text-xl flex items-center justify-center mx-auto mb-6 border-4 border-aquaAccent group hover:bg-slateBlue hover:text-white transition-all duration-300">
+                        01
+                    </div>
+                    <h3 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue mb-2">Thermal Scan</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed px-4">
+                        We detect thermal profiles and moisture patterns within cavities without drills or destruction.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative z-10 text-center reveal">
+                    <div class="w-16 h-16 rounded-full bg-white text-slateBlue shadow-md font-sora font-extrabold text-xl flex items-center justify-center mx-auto mb-6 border-4 border-aquaAccent group hover:bg-slateBlue hover:text-white transition-all duration-300">
+                        02
+                    </div>
+                    <h3 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue mb-2">Barrier Shield</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed px-4">
+                        We apply custom eco-barriers at ingress sites to sever colonization pathways.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative z-10 text-center reveal">
+                    <div class="w-16 h-16 rounded-full bg-white text-slateBlue shadow-md font-sora font-extrabold text-xl flex items-center justify-center mx-auto mb-6 border-4 border-aquaAccent group hover:bg-slateBlue hover:text-white transition-all duration-300">
+                        03
+                    </div>
+                    <h3 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue mb-2">Eradication</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed px-4">
+                        Targeted non-repellents wipe out active pest populations without saturating spaces.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative z-10 text-center reveal">
+                    <div class="w-16 h-16 rounded-full bg-white text-slateBlue shadow-md font-sora font-extrabold text-xl flex items-center justify-center mx-auto mb-6 border-4 border-aquaAccent group hover:bg-slateBlue hover:text-white transition-all duration-300">
+                        04
+                    </div>
+                    <h3 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue mb-2">Vigilance</h3>
+                    <p class="text-gray-500 text-xs leading-relaxed px-4">
+                        Biochemical smart sensors alert us of activity long before physical signs surface.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. GALLERY SECTION -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-left mb-16 reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Before & After Vigilance</span>
+                <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 uppercase">Eradication in Action</h2>
+                <div class="h-1.5 w-20 bg-aquaAccent"></div>
+            </div>
+
+            <!-- Image Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 reveal">
+                <!-- Case 1 -->
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Bed+Bug+Infested+Mattress" alt="Severe bedbug activity on modern mattress seam" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-red-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">Before</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Critical Bed Bug Colonization</h4>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/4CC9F0/FFFFFF?text=Clean+Sanitized+Mattress" alt="Clean and thermally sanitized allergy protected mattress" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-emerald-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">After Thermal Treatment</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Restored & Biosecure Mattress</h4>
+                    </div>
+                </div>
+                <!-- Case 2 -->
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Damaged+Foundation+Termites" alt="Extensive wood rot and termite tracking channels inside wood frame" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-red-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">Before</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Active Subterranean Damage</h4>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/4CC9F0/FFFFFF?text=Clean+Protected+Slab" alt="Basement timber framework secured with barrier systems" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-emerald-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">After Chemical Barrier</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Sealed Barrier Protection</h4>
+                    </div>
+                </div>
+                <!-- Case 3 -->
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Rodent+Entry+Point" alt="Unsealed crawlspace gap allowing rat intrusion" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-red-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">Before</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Exposed Ingress Gap</h4>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl shadow-lg relative bg-slateBlue">
+                    <img src="https://placehold.co/800x600/4CC9F0/FFFFFF?text=Steel+Mesh+Sealed+Gap" alt="Clean crawlspace gap sealed with steel mesh exclusion matrix" class="w-full h-64 object-cover transition-all duration-500 group-hover:scale-105 group-hover:brightness-50">
+                    <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/80 via-black/40 to-transparent text-white">
+                        <span class="bg-emerald-500 text-[10px] font-extrabold uppercase tracking-wider px-2 py-1 rounded-md">After exclusion</span>
+                        <h4 class="font-sora font-extrabold uppercase tracking-wider text-base mt-2">Steel Exclusion Seal</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. TESTIMONIALS SECTION -->
+    <section class="py-24 bg-lightGrey overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Client Reviews</span>
+                <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 uppercase">Validated Peace of Mind</h2>
+                <div class="h-1.5 w-20 bg-aquaAccent mx-auto"></div>
+            </div>
+
+            <!-- Testimonial Slider Frame -->
+            <div class="relative max-w-4xl mx-auto reveal">
+                <div id="testimonial-container" class="relative overflow-hidden h-[340px] md:h-[260px]">
+                    
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide absolute top-0 left-0 w-full h-full opacity-100 transition-all duration-500 transform translate-x-0 bg-white p-8 md:p-12 rounded-3xl shadow-xl border-l-8 border-slateBlue">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <img src="https://placehold.co/100x100/3A5A78/FFFFFF?text=Sarah+J" alt="Sarah J. client avatar" class="w-14 h-14 rounded-full object-cover">
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue">Sarah Jenkins</h4>
+                                <span class="text-gray-400 text-xs">Homeowner, Brooklyn</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-base italic leading-relaxed">
+                            "We had a major termite concern. The technicians used thermal scanners and found exactly where the colony entered. They put up custom barriers and we haven't seen a single insect since. Worth every dollar!"
+                        </p>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide absolute top-0 left-0 w-full h-full opacity-0 transition-all duration-500 transform translate-x-full bg-white p-8 md:p-12 rounded-3xl shadow-xl border-l-8 border-slateBlue">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <img src="https://placehold.co/100x100/3A5A78/FFFFFF?text=Marcus+A" alt="Marcus A. client avatar" class="w-14 h-14 rounded-full object-cover">
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue">Marcus Aurelius</h4>
+                                <span class="text-gray-400 text-xs">Manager, Bella Italia Bistro</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-base italic leading-relaxed">
+                            "Health inspectors are rigorous, and a single roach sighting could ruin our reputation. ABC's entomologist set up a brilliant, scent-free commercial defense system. Our restaurant remains spotless and safe."
+                        </p>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide absolute top-0 left-0 w-full h-full opacity-0 transition-all duration-500 transform translate-x-full bg-white p-8 md:p-12 rounded-3xl shadow-xl border-l-8 border-slateBlue">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <img src="https://placehold.co/100x100/3A5A78/FFFFFF?text=Diana+P" alt="Diana P. client avatar" class="w-14 h-14 rounded-full object-cover">
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-sm text-slateBlue">Diana Prince</h4>
+                                <span class="text-gray-400 text-xs">Property Owner, Queens</span>
+                            </div>
+                        </div>
+                        <div class="flex text-amber-400 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-600 text-base italic leading-relaxed">
+                            "Safe and humane wildlife trap setups. They removed raccoons nestling under our back deck without any harm to the family, then permanently steel-meshed the gaps. Professional and compassionate company."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Slider Controls -->
+                <div class="flex justify-center items-center space-x-4 mt-8">
+                    <button id="slider-prev" class="w-10 h-10 rounded-full bg-slateBlue/10 hover:bg-slateBlue hover:text-white transition-colors text-slateBlue flex items-center justify-center">
+                        <i class="fa-solid fa-chevron-left text-sm"></i>
+                    </button>
+                    <!-- Indicators -->
+                    <div class="flex space-x-2" id="slider-indicators">
+                        <span class="indicator-dot w-2.5 h-2.5 rounded-full bg-slateBlue cursor-pointer"></span>
+                        <span class="indicator-dot w-2.5 h-2.5 rounded-full bg-slateBlue/30 cursor-pointer"></span>
+                        <span class="indicator-dot w-2.5 h-2.5 rounded-full bg-slateBlue/30 cursor-pointer"></span>
+                    </div>
+                    <button id="slider-next" class="w-10 h-10 rounded-full bg-slateBlue/10 hover:bg-slateBlue hover:text-white transition-colors text-slateBlue flex items-center justify-center">
+                        <i class="fa-solid fa-chevron-right text-sm"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. PRICING SECTION -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Our Rates</span>
+                <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 uppercase">Surgical Protection Packages</h2>
+                <div class="h-1.5 w-20 bg-aquaAccent mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch reveal">
+                
+                <!-- Plan 1: Preventative -->
+                <div class="bg-lightGrey rounded-3xl p-8 border-l-8 border-slateBlue flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+                    <div>
+                        <span class="text-slateBlue font-sora font-extrabold text-xs uppercase tracking-widest">Seasonal Barrier</span>
+                        <h4 class="font-sora font-extrabold text-3xl text-slateBlue mt-2 mb-4">$39 <span class="text-sm font-normal text-gray-400">/ month</span></h4>
+                        <p class="text-gray-500 text-xs leading-relaxed mb-6">Designed for continuous bio-barriers keeping common pests permanently out of your house.</p>
+                        <div class="h-px bg-gray-200 mb-6"></div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Quarterly Perimeter Barriers</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>30+ Household Pest Coverage</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Interior Spot Barriers</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-400 line-through"><i class="fa-solid fa-xmark"></i> <span>Free Thermal scans</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="block text-center border-2 border-slateBlue hover:bg-slateBlue hover:text-white text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs py-4 rounded-xl transition-all duration-300">
+                        Book Seasonal Barrier
+                    </a>
+                </div>
+
+                <!-- Plan 2: Active Remediation -->
+                <div class="bg-slateBlue rounded-3xl p-8 border-l-8 border-aquaAccent flex flex-col justify-between text-white transform md:-translate-y-4 hover:-translate-y-6 hover:shadow-2xl transition-all duration-300 shadow-xl relative">
+                    <span class="absolute top-4 right-4 bg-aquaAccent text-slateBlue font-sora font-extrabold text-[10px] uppercase tracking-wider px-3 py-1 rounded-full">Best Seller</span>
+                    <div>
+                        <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest">Active Defend</span>
+                        <h4 class="font-sora font-extrabold text-3xl mt-2 mb-4">$149 <span class="text-sm font-normal text-gray-300">/ cleanout</span></h4>
+                        <p class="text-gray-300 text-xs leading-relaxed mb-6">High-density cleanout treatment engineered to resolve active crawling or rodent infestations instantly.</p>
+                        <div class="h-px bg-white/10 mb-6"></div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3 text-sm text-gray-200"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Surgical Target Gel & Baiting</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-200"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Ingress Seal & Mesh Exclusion</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-200"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Entomology Root Cause Scan</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-200"><i class="fa-solid fa-check text-aquaAccent"></i> <span>30-Day Money-Back Guarantee</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="block text-center bg-aquaAccent hover:bg-sky-400 text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs py-4 rounded-xl shadow-md transition-all duration-300">
+                        Select Active Defend
+                    </a>
+                </div>
+
+                <!-- Plan 3: Premium Commercial -->
+                <div class="bg-lightGrey rounded-3xl p-8 border-l-8 border-slateBlue flex flex-col justify-between group hover:-translate-y-2 hover:shadow-xl transition-all duration-300">
+                    <div>
+                        <span class="text-slateBlue font-sora font-extrabold text-xs uppercase tracking-widest">Enterprise Guard</span>
+                        <h4 class="font-sora font-extrabold text-3xl text-slateBlue mt-2 mb-4">Custom <span class="text-sm font-normal text-gray-400">/ quote</span></h4>
+                        <p class="text-gray-500 text-xs leading-relaxed mb-6">Heavy duty protection, constant biosecurity updates and logs compliant with retail and health standards.</p>
+                        <div class="h-px bg-gray-200 mb-6"></div>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Bi-weekly Inspections & Audits</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Regulatory Documentation</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>24/7 Immediate Emergency Fogging</span></li>
+                            <li class="flex items-center space-x-3 text-sm text-gray-600"><i class="fa-solid fa-check text-aquaAccent"></i> <span>Sanitation Consultation Matrix</span></li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="block text-center border-2 border-slateBlue hover:bg-slateBlue hover:text-white text-slateBlue font-sora font-extrabold uppercase tracking-wider text-xs py-4 rounded-xl transition-all duration-300">
+                        Request Quote Now
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FAQ SECTION -->
+    <section class="py-24 bg-lightGrey">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">FAQ</span>
+                <h2 class="font-sora font-extrabold text-4xl text-slateBlue mb-6 uppercase">Your Inquiries Answered</h2>
+                <div class="h-1.5 w-20 bg-aquaAccent mx-auto"></div>
+            </div>
+
+            <!-- Accordion container -->
+            <div class="space-y-4 reveal">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border-l-8 border-slateBlue transition-all duration-300 hover:shadow-md">
+                    <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                        <span class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm">Are formulations safe for children and pets?</span>
+                        <i class="fa-solid fa-chevron-down text-slateBlue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-6 text-gray-500 text-sm leading-relaxed">
+                            Yes, absolutely. We use eco-friendly and EPA-approved biological agents designed to target specific insect biologies without affecting human or mammalian health. Your children and pets are safe inside the house during and immediately after our targeted applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border-l-8 border-slateBlue transition-all duration-300 hover:shadow-md">
+                    <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                        <span class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm">What does the money-back guarantee entail?</span>
+                        <i class="fa-solid fa-chevron-down text-slateBlue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-6 text-gray-500 text-sm leading-relaxed">
+                            If you detect active pest activity within the covered areas of your home inside 30 days post-treatment, we will dispatch a technician to treat the zone again completely free of charge. If we still cannot resolve the problem after 2 followups, we will refund your original treatment invoice in full.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border-l-8 border-slateBlue transition-all duration-300 hover:shadow-md">
+                    <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                        <span class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm">Do we need to vacate during thermal treatment?</span>
+                        <i class="fa-solid fa-chevron-down text-slateBlue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-6 text-gray-500 text-sm leading-relaxed">
+                            For thermal bed bug or localized termite remediation, we require the home to be unoccupied for approximately 4 to 6 hours while our smart sensors heat selected zones to critical target heat limits. For our typical liquid chemical perimeter barriers and roach gel setups, you can stay inside without issue.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border-l-8 border-slateBlue transition-all duration-300 hover:shadow-md">
+                    <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                        <span class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm">How quickly can emergency units deploy?</span>
+                        <i class="fa-solid fa-chevron-down text-slateBlue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-6 text-gray-500 text-sm leading-relaxed">
+                            We operate emergency defense trucks round-the-clock (24/7). For severe wasp outbreaks, active wildlife intrusions, or sudden commercial commercial issues, we usually have a specialist at your property within 2 hours of booking.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border-l-8 border-slateBlue transition-all duration-300 hover:shadow-md">
+                    <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center focus:outline-none" aria-expanded="false">
+                        <span class="font-sora font-extrabold uppercase tracking-wider text-slateBlue text-sm">Will you require lock-in contracts?</span>
+                        <i class="fa-solid fa-chevron-down text-slateBlue transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-6 pb-6 text-gray-500 text-sm leading-relaxed">
+                            Never. We believe premium work builds loyalty. You can order individual active remediation cleanouts, or subscribe to our low-cost monthly Seasonal Barrier packages, which you can cancel or pause easily at any time without fees.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CONTACT & LEAD FORM SECTION -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-stretch lg:space-x-16">
+                
+                <!-- Form Column -->
+                <div class="lg:w-1/2 reveal mb-16 lg:mb-0 bg-lightGrey p-8 md:p-12 rounded-3xl border-l-8 border-slateBlue">
+                    <span class="text-aquaAccent font-sora font-extrabold text-xs uppercase tracking-widest block mb-2">Secure Your Sanctuary</span>
+                    <h2 class="font-sora font-extrabold text-3xl text-slateBlue mb-6 uppercase">Request A Bio-Defense Scan</h2>
+                    
+                    <!-- Lead Form -->
+                    <form id="lead-form" class="space-y-6">
+                        <!-- Name -->
+                        <div>
+                            <label for="form-name" class="block font-sora font-extrabold text-slateBlue text-xs uppercase tracking-wider mb-2">Full Name *</label>
+                            <input type="text" id="form-name" required placeholder="Sarah Jenkins" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-aquaAccent text-slateBlue text-sm transition-all">
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div>
+                            <label for="form-phone" class="block font-sora font-extrabold text-slateBlue text-xs uppercase tracking-wider mb-2">Phone Number *</label>
+                            <input type="tel" id="form-phone" required placeholder="+1 (800) 555-0199" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-aquaAccent text-slateBlue text-sm transition-all">
+                        </div>
+
+                        <!-- Address -->
+                        <div>
+                            <label for="form-address" class="block font-sora font-extrabold text-slateBlue text-xs uppercase tracking-wider mb-2">Address / Area *</label>
+                            <input type="text" id="form-address" required placeholder="100 Safe Haven Boulevard, Metro City" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-aquaAccent text-slateBlue text-sm transition-all">
+                        </div>
+
+                        <!-- Service needed (Grouped Dropdown) -->
+                        <div>
+                            <label for="form-service" class="block font-sora font-extrabold text-slateBlue text-xs uppercase tracking-wider mb-2">Service Needed *</label>
+                            <select id="form-service" required class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white focus:outline-none focus:ring-2 focus:ring-aquaAccent text-slateBlue text-sm transition-all">
+                                <option value="" disabled selected>Select service category...</option>
+                                <optgroup label="Residential Defenses">
+                                    <option value="Termite Eradication">Termite Eradication & Barriers</option>
+                                    <option value="Bed Bug Thermal treatment">Bed Bug Thermal Eradication</option>
+                                    <option value="Rodent Exclusion">Rodent Sealing & Exclusion</option>
+                                    <option value="Cockroach Colony Removal">Cockroach Elimination</option>
+                                    <option value="Ant Nest Destruction">Ant Nest Removal</option>
+                                    <option value="Mosquito Fogging">Mosquito Barrier Fogging</option>
+                                </optgroup>
+                                <optgroup label="Commercial Enterprise Guard">
+                                    <option value="Commercial Multi-Pest Audit">Commercial Sanitation Audit</option>
+                                    <option value="Restaurant Multi-Pest Audit">Restaurant Defense System</option>
+                                    <option value="Warehouse Pest Audit">Warehouse Pest Exclusion</option>
+                                </optgroup>
+                                <optgroup label="Specialist Biosecurity">
+                                    <option value="Humane Wildlife Relocation">Wildlife Trapping & Relocation</option>
+                                    <option value="Emergency 24/7 Outbreak Response">Emergency 24/7 Outbreak Response</option>
+                                </optgroup>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label for="form-message" class="block font-sora font-extrabold text-slateBlue text-xs uppercase tracking-wider mb-2">Additional Specifications (Optional)</label>
+                            <textarea id="form-message" rows="3" placeholder="Explain the symptoms you have detected..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-aquaAccent text-slateBlue text-sm transition-all"></textarea>
+                        </div>
+
+                        <!-- Submit Button (Direct to WhatsApp) -->
+                        <button type="submit" class="w-full bg-slateBlue hover:bg-slate-700 text-white font-sora font-extrabold uppercase tracking-wider text-xs py-4 px-6 rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-xl">
+                            I Want This Service
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Map & Info Column -->
+                <div class="lg:w-1/2 flex flex-col justify-between reveal">
+                    <!-- Map Placeholder -->
+                    <div class="rounded-3xl overflow-hidden shadow-md bg-lightGrey flex-grow relative h-80 lg:h-auto mb-8 border border-gray-100">
+                        <img src="https://placehold.co/800x600/3A5A78/FFFFFF?text=Coverage+Map+Metro+City" alt="Stylized vector coverage area map of ABC Pest Control" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-slateBlue/5 pointer-events-none"></div>
+                        <!-- Decorative Pin Info -->
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-md px-6 py-4 rounded-2xl shadow-xl border border-aquaAccent/40 flex items-center space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-aquaAccent flex items-center justify-center text-white"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-xs text-slateBlue leading-tight">Metro HQ</h4>
+                                <span class="text-gray-500 text-xs">Serving the Entire Metro Area</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Detail 1 -->
+                        <div class="bg-lightGrey p-6 rounded-2xl flex items-center space-x-4 border-l-4 border-slateBlue">
+                            <div class="w-12 h-12 rounded-xl bg-slateBlue/10 flex items-center justify-center text-slateBlue text-lg"><i class="fa-solid fa-map-location-dot"></i></div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-xs text-slateBlue">Our Head Office</h4>
+                                <p class="text-gray-500 text-xs mt-1">100 Safe Haven Blvd, NY 10001</p>
+                            </div>
+                        </div>
+                        <!-- Detail 2 -->
+                        <div class="bg-lightGrey p-6 rounded-2xl flex items-center space-x-4 border-l-4 border-slateBlue">
+                            <div class="w-12 h-12 rounded-xl bg-slateBlue/10 flex items-center justify-center text-slateBlue text-lg"><i class="fa-solid fa-headset"></i></div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-xs text-slateBlue">24/7 Support Line</h4>
+                                <p class="text-gray-500 text-xs mt-1">+1 (800) 555-0199</p>
+                            </div>
+                        </div>
+                        <!-- Detail 3 -->
+                        <div class="bg-lightGrey p-6 rounded-2xl flex items-center space-x-4 border-l-4 border-slateBlue">
+                            <div class="w-12 h-12 rounded-xl bg-slateBlue/10 flex items-center justify-center text-slateBlue text-lg"><i class="fa-solid fa-envelope-open-text"></i></div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-xs text-slateBlue">Electronic Mail</h4>
+                                <p class="text-gray-500 text-xs mt-1">vigilance@abcpest.com</p>
+                            </div>
+                        </div>
+                        <!-- Detail 4 -->
+                        <div class="bg-lightGrey p-6 rounded-2xl flex items-center space-x-4 border-l-4 border-slateBlue">
+                            <div class="w-12 h-12 rounded-xl bg-slateBlue/10 flex items-center justify-center text-slateBlue text-lg"><i class="fa-solid fa-clipboard-check"></i></div>
+                            <div>
+                                <h4 class="font-sora font-extrabold uppercase tracking-wider text-xs text-slateBlue">Response Unit</h4>
+                                <p class="text-emerald-500 font-semibold text-xs mt-1 flex items-center"><span class="w-2 h-2 rounded-full bg-emerald-500 inline-block mr-1.5 animate-ping"></span> Active & Standing By</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. FOOTER SECTION -->
+    <footer class="bg-slateBlue pt-20 pb-8 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16 border-b border-white/10">
+                
+                <!-- About Grid -->
+                <div class="space-y-6">
+                    <a href="#home" class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-lg bg-aquaAccent flex items-center justify-center text-slateBlue font-bold text-xl">
+                            <i class="fa-solid fa-shield-halved text-lg"></i>
+                        </div>
+                        <span class="font-sora font-extrabold text-2xl tracking-tight uppercase">ABC <span class="text-aquaAccent">Pest</span></span>
+                    </a>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Leading bio-security exclusions and targeted ecological pest extermination across the metropolitan area since 2016. Safeguarding your peace of mind 24/7.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/abcpestcontrol" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-aquaAccent hover:text-slateBlue transition-colors"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                        <a href="https://www.instagram.com/abcpestcontrol" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-aquaAccent hover:text-slateBlue transition-colors"><i class="fa-brands fa-instagram text-sm"></i></a>
+                        <a href="https://www.twitter.com/abcpestcontrol" target="_blank" rel="noopener" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-aquaAccent hover:text-slateBlue transition-colors"><i class="fa-brands fa-twitter text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigation Links Grid -->
+                <div>
+                    <h4 class="font-sora font-extrabold uppercase tracking-wider text-sm mb-6 text-aquaAccent">Vigilance Center</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-300 hover:text-white text-sm transition-colors">Home Base</a></li>
+                        <li><a href="#services" class="text-gray-300 hover:text-white text-sm transition-colors">Eradication Protocol</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white text-sm transition-colors">Entomology Team</a></li>
+                        <li><a href="#gallery" class="text-gray-300 hover:text-white text-sm transition-colors">Case Histories</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white text-sm transition-colors">Enlist Now</a></li>
+                    </ul>
+                </div>
+
+                <!-- Service Areas List -->
+                <div>
+                    <h4 class="font-sora font-bold text-lg mb-6 text-aquaAccent">Active Service Areas</h4>
+                    <ul class="space-y-3 text-gray-300 text-sm">
+                        <li><i class="fa-solid fa-location-dot text-aquaAccent mr-2 text-xs"></i> Brooklyn, NY</li>
+                        <li><i class="fa-solid fa-location-dot text-aquaAccent mr-2 text-xs"></i> Manhattan, NY</li>
+                        <li><i class="fa-solid fa-location-dot text-aquaAccent mr-2 text-xs"></i> Queens, NY</li>
+                        <li><i class="fa-solid fa-location-dot text-aquaAccent mr-2 text-xs"></i> Staten Island, NY</li>
+                        <li><i class="fa-solid fa-location-dot text-aquaAccent mr-2 text-xs"></i> Long Island & Metro</li>
+                    </ul>
+                </div>
+
+                <!-- Strategic Disclaimer -->
+                <div class="space-y-4">
+                    <h4 class="font-sora font-bold text-lg mb-6 text-aquaAccent">Immediate Ingress Shield</h4>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        Suspect termites, wood bores or bedbugs? Enlist professional biosecurity barriers immediately before structures face irreparable harm.
+                    </p>
+                    <a href="tel:+18005550199" class="inline-flex items-center space-x-2 bg-white/10 hover:bg-white/20 text-white font-sora font-semibold px-4 py-2 rounded-lg text-sm transition-all">
+                        <i class="fa-solid fa-phone text-aquaAccent"></i>
+                        <span>Enlist 24/7 Outbreak Truck</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Footer Bottom Credits -->
+            <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-gray-400 text-xs">
+                <span>&copy; 2026 ABC Pest Control. All Rights Reserved.</span>
+                <span class="mt-4 md:mt-0">
+                    Website by <a href="https://ebookcharm.com" target="_blank" rel="noopener" class="hover:text-white underline transition-colors">ebookcharm Web Services</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATERS: FLOATING PULSING WHATSAPP BUTTON (Bottom Right) -->
+    <a href="https://wa.me/15551234567?text=Hi%2C%20I%20need%20pest%20control%20service" 
+       id="floating-whatsapp"
+       target="_blank" 
+       rel="noopener"
+       aria-label="Chat on WhatsApp"
+       class="fixed bottom-6 right-6 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center text-3xl shadow-2xl transition-all duration-300 transform hover:scale-110 active:scale-95 animate-whatsapp-pulse">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // Configuration: Placeholder WhatsApp Business Phone Number
+        const WHATSAPP_PHONE = '15551234567';
+
+        // Sticky Header Shadow on Scroll
+        const header = document.getElementById('sticky-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.remove('bg-white');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/95', 'backdrop-blur-md');
+                header.classList.add('bg-white');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = menuBtn.querySelector('i');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            } else {
+                menuIcon.className = 'fa-solid fa-xmark text-2xl';
+            }
+        });
+
+        // Close mobile menu when a mobile nav link is clicked
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-2xl';
+            });
+        });
+
+        // Scroll Trigger Reveal Animations using Intersection Observer
+        const reveals = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Reveal once
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        reveals.forEach(el => revealObserver.observe(el));
+
+        // FAQ Accordion Interaction
+        const faqToggles = document.querySelectorAll('.faq-toggle');
+        faqToggles.forEach(toggle => {
+            toggle.addEventListener('click', () => {
+                const content = toggle.nextElementSibling;
+                const icon = toggle.querySelector('i');
+                const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+
+                // Close other open FAQ items first
+                faqToggles.forEach(otherToggle => {
+                    if (otherToggle !== toggle && otherToggle.getAttribute('aria-expanded') === 'true') {
+                        otherToggle.setAttribute('aria-expanded', 'false');
+                        otherToggle.nextElementSibling.style.maxHeight = '0';
+                        otherToggle.querySelector('i').style.transform = 'rotate(0deg)';
+                        otherToggle.parentElement.classList.remove('shadow-md', 'border-aquaAccent/40');
+                    }
+                });
+
+                // Toggle this one
+                toggle.setAttribute('aria-expanded', !isExpanded);
+                if (!isExpanded) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(180deg)';
+                    toggle.parentElement.classList.add('shadow-md', 'border-aquaAccent/40');
+                } else {
+                    content.style.maxHeight = '0';
+                    icon.style.transform = 'rotate(0deg)';
+                    toggle.parentElement.classList.remove('shadow-md', 'border-aquaAccent/40');
+                }
+            });
+        });
+
+        // Testimonial Carousel Slider Interaction
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const prevBtn = document.getElementById('slider-prev');
+        const nextBtn = document.getElementById('slider-next');
+        const indicatorDots = document.querySelectorAll('.indicator-dot');
+        let currentSlide = 0;
+
+        // Ensure slide initialization
+        function updateSlider(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('opacity-100', 'translate-x-0');
+                slide.classList.add('opacity-0', 'translate-x-full');
+                indicatorDots[i].classList.remove('bg-slateBlue');
+                indicatorDots[i].classList.add('bg-slateBlue/30');
+            });
+
+            slides[index].classList.remove('opacity-0', 'translate-x-full');
+            slides[index].classList.add('opacity-100', 'translate-x-0');
+            indicatorDots[index].classList.remove('bg-slateBlue/30');
+            indicatorDots[index].classList.add('bg-slateBlue');
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+            updateSlider(currentSlide);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlider(currentSlide);
+        });
+
+        indicatorDots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                updateSlider(currentSlide);
+            });
+        });
+
+        // Auto-scroll testimonials every 6 seconds
+        let autoScrollTimer = setInterval(() => {
+            currentSlide = (currentSlide + 1) % slides.length;
+            updateSlider(currentSlide);
+        }, 6000);
+
+        // Reset timer on manual slider interaction
+        const sliderFrame = document.getElementById('testimonial-container').parentElement;
+        sliderFrame.addEventListener('mouseenter', () => clearInterval(autoScrollTimer));
+        sliderFrame.addEventListener('mouseleave', () => {
+            autoScrollTimer = setInterval(() => {
+                currentSlide = (currentSlide + 1) % slides.length;
+                updateSlider(currentSlide);
+            }, 6000);
+        });
+
+        // Floating WhatsApp Button GA4 Event Fire
+        const floatingWhatsapp = document.getElementById('floating-whatsapp');
+        floatingWhatsapp.addEventListener('click', () => {
+            /* START ANALYTICS EVENT CLICK */
+            gtag('event', 'whatsapp_button_click', {
+                'event_category': 'Contact',
+                'event_label': 'Floating WhatsApp button clicked'
+            });
+            /* END ANALYTICS EVENT CLICK */
+        });
+
+        // Lead Form Validation & WhatsApp Redirection
+        const leadForm = document.getElementById('lead-form');
+        
+        leadForm.addEventListener('submit', (event) => {
+            event.preventDefault(); // Block standard refresh
+
+            const nameValue = document.getElementById('form-name').value.trim();
+            const phoneValue = document.getElementById('form-phone').value.trim();
+            const addressValue = document.getElementById('form-address').value.trim();
+            const serviceValue = document.getElementById('form-service').value;
+            const messageValue = document.getElementById('form-message').value.trim();
+
+            // Validate details
+            if (!nameValue || !phoneValue || !addressValue || !serviceValue) {
+                alert('Please complete all required fields (*).');
+                return;
+            }
+
+            // Simple phone format verification (requires at least 7 digits)
+            const numericPhone = phoneValue.replace(/[^0-9]/g, '');
+            if (numericPhone.length < 7) {
+                alert('Please enter a valid phone number.');
+                return;
+            }
+
+            /* START ANALYTICS FORM SUBMIT EVENT */
+            gtag('event', 'booking_form_submit', {
+                'event_category': 'Engagement',
+                'service_type': serviceValue,
+                'client_name_hash': nameValue.substring(0, 3) + '***'
+            });
+            /* END ANALYTICS FORM SUBMIT EVENT */
+
+            // Build dynamic text format:
+            // "Hi, I want pest control service.
+            // Name: [value]
+            // Address: [value]
+            // Service Needed: [value]
+            // Phone: [value]"
+            let rawText = `Hi, I want pest control service.\n`;
+            rawText += `Name: ${nameValue}\n`;
+            rawText += `Address: ${addressValue}\n`;
+            rawText += `Service Needed: ${serviceValue}\n`;
+            rawText += `Phone: ${phoneValue}`;
+            
+            if (messageValue) {
+                rawText += `\nMessage: ${messageValue}`;
+            }
+
+            // Properly URL-Encode text string
+            const encodedText = encodeURIComponent(rawText);
+
+            // Construct redirect URL
+            const targetUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodedText}`;
+
+            // Redirect in a new tab safely
+            window.open(targetUrl, '_blank');
+        });
+    </script>
+</body>
+</html>

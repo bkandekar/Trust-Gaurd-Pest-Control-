@@ -1,0 +1,6 @@
+{
+  "name": "TrustGuard",
+  "description": "Trusted protection for your home and business, covering Malvan, Kankavli, and Vengurla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
